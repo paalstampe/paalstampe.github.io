@@ -41,6 +41,7 @@ Hold HANDOVER.md oppdatert når noe vesentlig endres i oppsettet.
 - Android/Windows: `.claude/plattformtest.sh <url>` simulerer Android-telefoner og -nettbrett og Windows (faste rullefelt) i Chromium.
   Kjør ved layoutendringer. Ekte enheter og Firefox dekkes ikke.
 - Før fletting av kodeendringer: kjør /code-review (standardnivå) og /simplify på grenen selv, uten at Pål ber om det.
+  Er endringen liten (under rundt 100 linjer), gjør du begge gjennomgangene selv i økta, uten underagenter.
   Rett funnene som holder, nevn kort i PR-beskrivelsen hva som ble funnet og rettet. Gjelder ikke rene data- og tekstendringer.
 - Fletting: Kan du selv verifisere at alt er i orden (skjermbilder mobil + desktop, begge språk, ingen JS-feil),
   åpne PR og flett uten å spørre. Er det noe Pål bør se på (designvalg, smak, ordlyd, usikkerhet), push grenen,
